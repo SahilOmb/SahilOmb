@@ -71,9 +71,9 @@ I'm a Computer Science grad and an aspiring Full Stack Developer who simply love
 
 <!--📫 Reach me at : [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sahilomble22@gmail.com) -->
 <br>
-      <blockquote>
-        "Destiny is a funny thing. You never know how things are going to work out. But if you keep an open mind and an open heart, I promise you will find your own destiny someday."
-        <br><br>
-        — <strong>Uncle Iroh</strong>, <em>Avatar: The Last Airbender</em>
-      </blockquote>
+     <p align="center">
+  <i>"Failure is only the opportunity to begin again. Only this time, more wisely."</i>
+  <br/>— <b>Uncle Iroh</b> (Avatar: The Last Airbender)
+</p>
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1b4332,100:52b788&height=70&section=footer&fontSize=0" />
